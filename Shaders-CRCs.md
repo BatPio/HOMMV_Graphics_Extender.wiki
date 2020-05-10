@@ -29,7 +29,7 @@
 |ED87E14A|Trees in adventure map|?|?|
 |2D7C67BC|Fog?|?|?|
 |10E19513|GUI/HUD, Icons|?|?|
-|0AC324AD|Water|[File](../tree/master/shaders%20reverse%20engineering/asm/PixelShader/0AC324AD.txt)|[File](../tree/master/shaders%20reverse%20engineering/asm/PixelShader/0AC324AD.hlsl)|
+|0AC324AD|Water|[File](../tree/master/reverse_engineering/asm/PixelShader/0AC324AD.txt)|[File](../tree/master/reverse_engineering/hlsl/PixelShader/0AC324AD.hlsl)|
 |0AC324AD|Emblems, flat parts od models|[File](shaders%20reverse%20engineering/asm/PixelShader/0AC324AD.txt)|[File](/shaders%20reverse%20engineering/hlsl/PixelShader/0AC324AD.hlsl)|
 |EC4B6A44|Shadows|[File](shaders%20reverse%20engineering/asm/PixelShader/EC4B6A44.txt)|[File](/shaders%20reverse%20engineering/hlsl/PixelShader/EC4B6A44.hlsl)|
 |A0C2C2C8|Shiny effect|?|?|
