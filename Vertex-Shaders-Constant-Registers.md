@@ -1,11 +1,14 @@
 # Vertex Shaders Constant Registers
 
+### C0 diffuse light color ?
+Type: float4 
+
 ### C10 - ModelViewMatrix 
 Type: float4x4
 
 Matrix used to transform position to world coordinate system.
 
-### C16 - diffuse light color 
+### C16 - selection diffuse light color 
 Type: float4 
 
 ### C19 - fog factors
