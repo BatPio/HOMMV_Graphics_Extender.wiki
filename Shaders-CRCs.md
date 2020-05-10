@@ -8,7 +8,7 @@
 |E6558889|GUI/HUD|?|?|
 |D643E9A1|Water|?|?|
 |DACA96F5|God rays, shines of lava|?|?|
-|E8C2210E|Selection of building in town screen|?|?|
+|E8C2210E|Selection of building in town screen|[File](../tree/master/reverse_engineering/asm/VertexShader/E8C2210E.txt)|[File](../tree/master/reverse_engineering/hlsl/VertexShader/E8C2210E.hlsl)|
 |B76E25B7|Buildings in town screen|?|?|
 |66984979|?|?|?|
 |5B7B5AC5|Crystals in dungeons|?|?|
