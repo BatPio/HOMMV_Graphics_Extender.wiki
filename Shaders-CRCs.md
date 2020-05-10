@@ -1,24 +1,24 @@
 # Shaders CRCs
 ## Vertex Shaders
-|CRC|Description|
-|---|---|
-|35DC8863|Shadows|
-|3914FD0C|Shiny effect, smoke, grass, fire, rain|
-|F252875C|SkyBox|
-|E6558889|GUI/HUD|
-|D643E9A1|Water|
-|DACA96F5|God rays, shines of lava|
-|E8C2210E|Selection of building in town screen|
-|B76E25B7|Buildings in town screen|
-|66984979|?|
-|5B7B5AC5|Crystals in dungeons|
-|E8C2210E|Heroes of map, selections?|
-|5D7EB6CE|Selection of monster in battle screen|
-|F252875C|Skybox in town?|
-|C5360006|Reflective materials, eq. roofs in castle town|
-|22442EA8|Terrain of adventure map|
-|ED5336CB|Trees in adventure map|
-|6E8DFBB9|Lava|
+|CRC|Description|ASM|HLSL|
+|---|---|---|---|
+|35DC8863|Shadows|?|?|
+|3914FD0C|Shiny effect, smoke, grass, fire, rain|?|?|
+|F252875C|SkyBox|?|?|
+|E6558889|GUI/HUD|?|?|
+|D643E9A1|Water|?|?|
+|DACA96F5|God rays, shines of lava|?|?|
+|E8C2210E|Selection of building in town screen|?|?|
+|B76E25B7|Buildings in town screen|?|?|
+|66984979|?|?|?|
+|5B7B5AC5|Crystals in dungeons|?|?|
+|E8C2210E|Heroes of map, selections?|?|?|
+|5D7EB6CE|Selection of monster in battle screen|?|?|
+|F252875C|Skybox in town?|?|?|
+|C5360006|Reflective materials, eq. roofs in castle town|?|?|
+|22442EA8|Terrain of adventure map|?|?|
+|ED5336CB|Trees in adventure map|?|?|
+|6E8DFBB9|Lava|?|?|
 ## Pixel Shaders
 |CRC|Description|ASM|HLSL|
 |---|---|---|---|
