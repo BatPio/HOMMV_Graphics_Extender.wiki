@@ -16,7 +16,7 @@
 |5D7EB6CE|Selection of monster in battle screen|?|?|
 |F252875C|Skybox in town?|?|?|
 |C5360006|Reflective materials, eq. roofs in castle town|?|?|
-|22442EA8|Terrain of adventure map|[File](../tree/master/reverse_engineering/asm/VertexShader/22442EA8.txt|?|
+|22442EA8|Terrain of adventure map|[File](../tree/master/reverse_engineering/asm/VertexShader/22442EA8.txt)|?|
 |ED5336CB|Trees in adventure map|?|?|
 |6E8DFBB9|Lava|?|?|
 ## Pixel Shaders
