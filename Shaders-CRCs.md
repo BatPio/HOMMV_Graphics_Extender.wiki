@@ -25,8 +25,8 @@
 |10E19513|Town light|?|?|
 |FA71F684|Smoke light|?|?|
 |087DD8EA|Selection of building in town screen|[File](../tree/master/reverse_engineering/asm/PixelShader/087DD8EA.txt)|[File](../tree/master/reverse_engineering/hlsl/PixelShader/087DD8EA.hlsl)|
-|9856D352|Terrain of adventure map|?|?|
-|ED87E14A|Trees in adventure map|?|?|
+|9856D352|Terrain of adventure map|[File](../tree/master/reverse_engineering/asm/PixelShader/9856D352.txt)|[File](../tree/master/reverse_engineering/hlsl/PixelShader/9856D352.hlsl)|
+|ED87E14A|Trees in adventure map, Creatures in Battle|[File](../tree/master/reverse_engineering/asm/PixelShader/ED87E14A.txt)|[File](../tree/master/reverse_engineering/hlsl/PixelShader/ED87E14A.hlsl)|
 |2D7C67BC|Fog?|?|?|
 |10E19513|GUI/HUD, Icons|?|?|
 |0AC324AD|Water|[File](../tree/master/reverse_engineering/asm/PixelShader/0AC324AD.txt)|[File](../tree/master/reverse_engineering/hlsl/PixelShader/0AC324AD.hlsl)|
