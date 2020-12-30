@@ -2,7 +2,7 @@
 ## Vertex Shaders
 |CRC|Description|ASM|HLSL|
 |---|---|---|---|
-|35DC8863|Shadows|?|?|
+|35DC8863|trees shadows|?|?|
 |3914FD0C|Shiny effect, smoke, grass, fire, rain|?|?|
 |F252875C|SkyBox|?|?|
 |E6558889|GUI/HUD|?|?|
@@ -19,13 +19,14 @@
 |22442EA8|Terrain of adventure map|[File](../tree/master/reverse_engineering/asm/VertexShader/22442EA8.hlsl)|[File](../tree/master/reverse_engineering/hlsl/VertexShader/22442EA8.hlsl)|
 |ED5336CB|Trees in adventure map|?|?|
 |6E8DFBB9|Lava|?|?|
+|AB97EDA9|AdvMap Hero and building shadow|?|?|
 ## Pixel Shaders
 |CRC|Description|ASM|HLSL|
 |---|---|---|---|
 |10E19513|Town light|?|?|
 |FA71F684|Smoke light|?|?|
-|087DD8EA|Selection of building in town screen|[File](../tree/master/reverse_engineering/asm/PixelShader/087DD8EA.txt)|[File](../tree/master/reverse_engineering/hlsl/PixelShader/087DD8EA.hlsl)|
-|9856D352|Terrain of adventure map|[File](../tree/master/reverse_engineering/asm/PixelShader/9856D352.txt)|[File](../tree/master/reverse_engineering/hlsl/PixelShader/9856D352.hlsl)|
+|087DD8EA|Selection of building in town screen, Adventure map hero shadow|[File](../tree/master/reverse_engineering/asm/PixelShader/087DD8EA.txt)|[File](../tree/master/reverse_engineering/hlsl/PixelShader/087DD8EA.hlsl)|
+|9856D352|Terrain of adventure map, pine branches|[File](../tree/master/reverse_engineering/asm/PixelShader/9856D352.txt)|[File](../tree/master/reverse_engineering/hlsl/PixelShader/9856D352.hlsl)|
 |ED87E14A|Trees in adventure map, Creatures in Battle|[File](../tree/master/reverse_engineering/asm/PixelShader/ED87E14A.txt)|[File](../tree/master/reverse_engineering/hlsl/PixelShader/ED87E14A.hlsl)|
 |2D7C67BC|Fog?|?|?|
 |10E19513|GUI/HUD, Icons|?|?|
@@ -38,3 +39,6 @@
 |032159BD|SkyBox|[File](../tree/master/reverse_engineering/asm/PixelShader/032159BD.txt)|[File](../tree/master/reverse_engineering/hlsl/PixelShader/032159BD.hlsl)|
 |2D7C67BC|Trasures on adventure map|?|?|
 |39B4968B|God rays|?|?|
+|47BE847|Hero icon in GUI|?|?|
+|EC4B6A44|Some shadow part|?|?|
+|87DD8EA| Some shadow part|?|?|
