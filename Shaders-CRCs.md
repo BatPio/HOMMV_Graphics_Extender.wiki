@@ -33,7 +33,7 @@
 |0AC324AD|Emblems, flat parts od models|[File](../tree/master/reverse_engineering/asm/PixelShader/0AC324AD.txt)|[File](../tree/master/reverse_engineering/hlsl/PixelShader/0AC324AD.hlsl)|
 |EC4B6A44|Shadows|[File](../tree/master/reverse_engineering/asm/PixelShader/EC4B6A44.txt)|[File](../tree/master/reverse_engineering/hlsl/PixelShader/EC4B6A44.hlsl)|
 |A0C2C2C8|Shiny effect|?|?|
-|4F244CED|?|?|?|
+|4F244CED|Flat trees branches|?|?|
 |FA71F684|Zombie fumes|?|?|
 |032159BD|SkyBox|[File](../tree/master/reverse_engineering/asm/PixelShader/032159BD.txt)|[File](../tree/master/reverse_engineering/hlsl/PixelShader/032159BD.hlsl)|
 |2D7C67BC|Trasures on adventure map|?|?|
